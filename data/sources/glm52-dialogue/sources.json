@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "gutenberg-844",
+    "ebook_id": 844,
+    "title": "The Importance of Being Earnest",
+    "author": "Oscar Wilde",
+    "url": "https://www.gutenberg.org/files/844/844-0.txt",
+    "final_url": "https://www.gutenberg.org/files/844/844-0.txt",
+    "file": "gutenberg-844.txt",
+    "bytes": 118088,
+    "sha256": "38f37d09b148a402b5c3d43c814a08ca5e6496f7d46fea30fd33f9f0f36bbb88",
+    "license": "Project Gutenberg License; public domain in the USA"
+  },
+  {
+    "source_id": "gutenberg-3825",
+    "ebook_id": 3825,
+    "title": "Pygmalion",
+    "author": "George Bernard Shaw",
+    "url": "https://www.gutenberg.org/ebooks/3825.txt.utf-8",
+    "final_url": "https://www.gutenberg.org/cache/epub/3825/pg3825.txt",
+    "file": "gutenberg-3825.txt",
+    "bytes": 215094,
+    "sha256": "bf2518b5c0f1e46e3190ab2e77a0ecb3e35a1e120b233e6cb27134395dff048a",
+    "license": "Project Gutenberg License; public domain in the USA"
+  },
+  {
+    "source_id": "gutenberg-1524",
+    "ebook_id": 1524,
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "url": "https://www.gutenberg.org/ebooks/1524.txt.utf-8",
+    "final_url": "https://www.gutenberg.org/cache/epub/1524/pg1524.txt",
+    "file": "gutenberg-1524.txt",
+    "bytes": 206895,
+    "sha256": "31584c19795779431b5933499a45b9cecb03e8c246b6ea7e245a2b6d65e8e784",
+    "license": "Project Gutenberg License; public domain in the USA"
+  },
+  {
+    "source_id": "gutenberg-2542",
+    "ebook_id": 2542,
+    "title": "A Doll's House",
+    "author": "Henrik Ibsen",
+    "url": "https://www.gutenberg.org/ebooks/2542.txt.utf-8",
+    "final_url": "https://www.gutenberg.org/cache/epub/2542/pg2542.txt",
+    "file": "gutenberg-2542.txt",
+    "bytes": 169080,
+    "sha256": "d72a481b08ca7ace73e8ca2087b2baec29fc00e0d6e493f5e877b12116bccf4f",
+    "license": "Project Gutenberg License; public domain in the USA"
+  }
+]
